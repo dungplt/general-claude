@@ -1,0 +1,5 @@
+{
+  "name": "ticket-flow",
+  "version": "0.1.0",
+  "description": "Ticket workflow: user story, design, build with dev and qc agents, final review by the user."
+}

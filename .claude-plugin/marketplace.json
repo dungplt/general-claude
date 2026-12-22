@@ -1,0 +1,6 @@
+{
+  "name": "general-claude",
+  "owner": { "name": "local" },
+  "description": "Local ticket workflow plugin.",
+  "plugins": [{ "name": "ticket-flow", "source": "./" }]
+}
